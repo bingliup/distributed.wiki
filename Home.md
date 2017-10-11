@@ -1,1 +1,1 @@
-Welcome to the distributed wiki!
+点击右侧菜单！！！
